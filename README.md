@@ -81,6 +81,7 @@ These are the classic assumptions of layout optimisation. The result is a lower 
 - [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim): keep a power grid alive in a browser game on real grid physics
 - [strategic-program-planner](https://github.com/Kursat6155/strategic-program-planner): optimal project schedules under limited resources and risk
 - [guard-the-grid](https://github.com/Kursat6155/guard-the-grid): stop false meter readings that no alarm can see, at the lowest possible price
+- [fewer-lines-more-power](https://github.com/Kursat6155/fewer-lines-more-power): switch off power lines and deliver more, with a proven maximum
 
 ## Contributing
 
