@@ -80,6 +80,7 @@ These are the classic assumptions of layout optimisation. The result is a lower 
 - [simulations-that-lie](https://github.com/Kursat6155/simulations-that-lie): two simulations, one with wrong physics; can you spot it?
 - [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim): keep a power grid alive in a browser game on real grid physics
 - [strategic-program-planner](https://github.com/Kursat6155/strategic-program-planner): optimal project schedules under limited resources and risk
+- [guard-the-grid](https://github.com/Kursat6155/guard-the-grid): stop false meter readings that no alarm can see, at the lowest possible price
 
 ## Contributing
 
