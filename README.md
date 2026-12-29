@@ -1,6 +1,6 @@
-# Can you draw the lightest bridge?
+# Lightest Bridge: Truss Design with a Proof of the Optimum
 
-Draw a truss. Get its exact weight. See how far it is from the lightest one possible, **with a proof that nothing lighter exists**.
+A browser truss designer and Python solver that give each bar its best thickness and prove the minimum weight.
 
 ### [▶ Play in your browser](https://kursat6155.github.io/lightest-bridge/)
 
@@ -9,6 +9,8 @@ Draw a truss. Get its exact weight. See how far it is from the lightest one poss
 [![CI](https://github.com/Kursat6155/lightest-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/Kursat6155/lightest-bridge/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
+
+Draw a truss. Get its exact weight. See how far it is from the lightest one possible, **with a proof that nothing lighter exists**.
 
 You choose where the bars go. A linear program gives each bar its best thickness and reports the weight. A second linear program has already found the best layout among every possible one, together with a certificate that your browser can check in milliseconds.
 
@@ -69,10 +71,6 @@ Volumes are in units of load × grid step / allowed stress. `best.bars` and `bes
 
 These are the classic assumptions of layout optimisation. The result is a lower limit and a good starting layout, not a design you may build.
 
-## Try the engineering side
-
-[**Truss Finite Elements on Eigenarium**](https://eigenarium.com/en/sim/truss-fem/), on my free site with 48 live science simulations, takes the opposite view: you choose real sections and materials, and it shows stresses, deflections and the buckling check.
-
 ## Related projects
 
 - [balance-the-shortest-pole](https://github.com/Kursat6155/balance-the-shortest-pole): balance a shrinking pole and compare with the proven limit for your reaction time
@@ -82,6 +80,12 @@ These are the classic assumptions of layout optimisation. The result is a lower 
 - [strategic-program-planner](https://github.com/Kursat6155/strategic-program-planner): optimal project schedules under limited resources and risk
 - [guard-the-grid](https://github.com/Kursat6155/guard-the-grid): stop false meter readings that no alarm can see, at the lowest possible price
 - [fewer-lines-more-power](https://github.com/Kursat6155/fewer-lines-more-power): switch off power lines and deliver more, with a proven maximum
+
+## Related simulations
+
+- [Truss FEM](https://eigenarium.com/en/sim/truss-fem/): forces and deflection in a truss.
+
+[Eigenarium](https://eigenarium.com/en/) is my free, open collection of interactive science simulations.
 
 ## Contributing
 
